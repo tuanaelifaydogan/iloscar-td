@@ -1,0 +1,4 @@
+# modern seawater held constant (consistency check: must equal the original model)
+time,Ca,Mg,SO4,dT,sealevel
+0,10.3,53.0,28.2352,0,0
+200000,10.3,53.0,28.2352,0,0

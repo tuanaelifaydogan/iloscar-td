@@ -1,0 +1,7 @@
+# Demonstration: Eocene -> modern major-ion composition over 10 Myr
+# (compressed in time; the real change took ~35-50 Myr). Linear in between.
+time,Ca,Mg,SO4
+0,20.0,30.0,14.0
+1000000,20.0,30.0,14.0
+9000000,10.3,53.0,28.2352
+10000000,10.3,53.0,28.2352

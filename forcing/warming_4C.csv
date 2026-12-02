@@ -1,0 +1,5 @@
+# +4 deg C ocean warming, ramped over 10 kyr, every box warms by the same amount
+time,dT
+0,0
+10000,4
+200000,4

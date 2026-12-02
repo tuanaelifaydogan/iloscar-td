@@ -1,0 +1,5 @@
+# Eocene seawater held constant (Ca, Mg from fluid inclusions; e.g. Horita et al. 2002,
+# Lowenstein et al. 2001; SO4 ~ 14 mmol/kg). Values are a starting estimate - edit as needed.
+time,Ca,Mg,SO4
+0,20.0,30.0,14.0
+20000000,20.0,30.0,14.0

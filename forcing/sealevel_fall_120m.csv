@@ -1,0 +1,5 @@
+# glacial-style sea-level fall of 120 m over 20 kyr (pressure effect only)
+time,sealevel
+0,0
+20000,-120
+200000,-120

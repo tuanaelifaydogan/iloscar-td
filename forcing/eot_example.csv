@@ -1,0 +1,10 @@
+# Illustrative Eocene-Oligocene Transition forcing (paleo setup, Eocene seawater)
+# - deep-water cooling 4 C, surface/intermediate 2 C, high-latitude 4 C (dT_* added to dT)
+# - Antarctic ice growth: sea-level fall of 70 m
+# - shelf rain factor (fsh) drops from 4.5 to 3 as shelves are exposed
+# Changes ramp in over 300 kyr starting at 100 kyr. Values are placeholders to refine.
+time,Ca,Mg,SO4,dT_surf,dT_int,dT_deep,dT_hl,sealevel,fsh
+0,20.0,30.0,14.0,0,0,0,0,0,4.5
+100000,20.0,30.0,14.0,0,0,0,0,0,4.5
+400000,20.0,30.0,14.0,-2,-2,-4,-4,-70,3.0
+1500000,20.0,30.0,14.0,-2,-2,-4,-4,-70,3.0
