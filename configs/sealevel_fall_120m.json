@@ -1,0 +1,7 @@
+{
+  "exp_name": "sealevel_fall_120m",
+  "FTYS": 0, "LOADFLAG": 1, "initfile": "preind_steady.dat",
+  "t0": 0, "tfinal": 200000,
+  "forcing_file": "../forcing/sealevel_fall_120m.csv",
+  "chem_mode": "loscar"
+}

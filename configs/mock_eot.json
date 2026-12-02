@@ -1,0 +1,9 @@
+{
+  "exp_name": "mock_eot",
+  "FTYS": 1, "LOADFLAG": 1, "initfile": "petm_steady_myami.dat",
+  "pref": 500, "pcsi": 1000, "rrain": 6.7, "fsh": 4.5, "thc": 25,
+  "d13cin": 2.0, "cac": 20e-3, "mgc": 30e-3,
+  "t0": 0, "tfinal": 4000000,
+  "forcing_file": "../forcing/mock_eot.csv",
+  "chem_mode": "myami"
+}

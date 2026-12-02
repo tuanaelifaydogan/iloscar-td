@@ -1,0 +1,1 @@
+{ "exp_name": "seawater_transition_myami", "FTYS": 1, "LOADFLAG": 1, "pref": 500, "pcsi": 1000, "rrain": 6.7, "fsh": 4.5, "thc": 25, "d13cin": 2.0, "cac": 20e-3, "mgc": 30e-3, "initfile": "petm_steady_myami.dat", "t0": 0, "tfinal": 10000000, "forcing_file": "../forcing/seawater_transition.csv", "chem_mode": "myami" }

@@ -1,0 +1,14 @@
+{
+  "exp_name": "pulse_modern",
+  "FTYS": 0,
+  "LOADFLAG": 1,
+  "initfile": "preind_steady.dat",
+  "tsnsflag": 1,
+  "cinpflag": 1,
+  "cinp": 1000,
+  "dccinp": -55,
+  "tcin0": 0,
+  "tcspan": 6000,
+  "t0": 0,
+  "tfinal": 200000
+}

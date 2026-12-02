@@ -1,0 +1,2 @@
+{ "exp_name": "modern_constant_loscar", "FTYS": 0, "LOADFLAG": 1, "initfile": "preind_steady.dat",
+  "t0": 0, "tfinal": 200000, "forcing_file": "../forcing/modern_constant.csv", "chem_mode": "loscar" }

@@ -1,0 +1,7 @@
+{
+  "exp_name": "warming_4C",
+  "FTYS": 0, "LOADFLAG": 1, "initfile": "preind_steady.dat",
+  "t0": 0, "tfinal": 200000,
+  "forcing_file": "../forcing/warming_4C.csv",
+  "chem_mode": "loscar"
+}

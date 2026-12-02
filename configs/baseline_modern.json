@@ -1,0 +1,8 @@
+{
+  "exp_name": "baseline_modern",
+  "FTYS": 0,
+  "LOADFLAG": 1,
+  "initfile": "preind_steady.dat",
+  "t0": 0,
+  "tfinal": 200000
+}
