@@ -70,5 +70,3 @@ The original web app (`iloscar/app.py`) still works. It doesn't expose the new o
 Please cite the original model when using this code:
 Zeebe (2012) *GMD* 5, 149–166; Li, Zeebe & Zhang (2024) *Global and Planetary Change* 236, 104413.
 For MyAMI: Hain et al. (2015) *Global Biogeochemical Cycles* 29, 517–533.
-
-MIT License (original copyright Shihan Li; modifications © 2026 T. E. Aydogan).
