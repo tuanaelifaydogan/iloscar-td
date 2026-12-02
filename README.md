@@ -3,7 +3,7 @@
 This is a modified version of [iLOSCAR](https://github.com/Shihan150/iloscar) (Li, Zeebe & Zhang 2024), the Python version of the LOSCAR carbon-cycle model (Zeebe 2012). In the original model, seawater chemistry, temperature and sea level are fixed. Here they can change through time.
 
 Undergraduate research project in the Derry Lab, Cornell University (Fall 2026).
-Author: Tuana Elif Aydogan · Mentor: Dr. Louis Derry
+Author: T. Elif Aydogan · Mentor: Dr. Louis Derry
 
 ## What's new
 
