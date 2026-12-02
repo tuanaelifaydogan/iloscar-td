@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+numba
+matplotlib
+pymyami>=2.1
+pytest
+# only needed for the original iLOSCAR web interface (iloscar/app.py)
+dash
+dash-bootstrap-components
+plotly
